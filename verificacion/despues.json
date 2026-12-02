@@ -1,0 +1,978 @@
+{
+ "acta-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "acta-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Board of Commissioners — Regular Meeting Minutes",
+   "caracteres_texto": 627,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 4,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 4
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 42,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "acta-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "acta-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Junta de Comisionados — Acta de sesión ordinaria",
+   "caracteres_texto": 676,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 4,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 4
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 40,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "aviso-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "aviso-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Public Notice: Water Main Repair",
+   "caracteres_texto": 366,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 5,
+   "comprobaciones_fallidas": 5,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "aviso-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "aviso-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Aviso público: reparación de tubería de agua",
+   "caracteres_texto": 401,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 5,
+   "comprobaciones_fallidas": 5,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "carta-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "carta-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Letter to Residents About Property Reassessment",
+   "caracteres_texto": 366,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 5,
+   "comprobaciones_fallidas": 5,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "carta-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "carta-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Carta a los residentes sobre la reevaluación de propiedades",
+   "caracteres_texto": 406,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 5,
+   "comprobaciones_fallidas": 5,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "folleto-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "folleto-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Ozama River Park Reopens",
+   "caracteres_texto": 308,
+   "imagenes": 2,
+   "figuras_con_alt": 2,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "Figure": 2,
+    "H1": 1,
+    "H2": 1,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 2
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 28,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "folleto-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "folleto-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Reabre el Parque del Río Ozama",
+   "caracteres_texto": 365,
+   "imagenes": 2,
+   "figuras_con_alt": 2,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "Figure": 2,
+    "H1": 1,
+    "H2": 1,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 2
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 28,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "permiso-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "permiso-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Fence Permit Application",
+   "caracteres_texto": 382,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 10,
+    "Span": 6
+   },
+   "hallazgos": []
+  },
+  "html": "permiso-en.html",
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 10,
+   "comprobaciones_fallidas": 43,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.18.1-3",
+    "7.18.3-1",
+    "7.18.4-1",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "permiso-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "permiso-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Solicitud de permiso de verja",
+   "caracteres_texto": 466,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 10,
+    "Span": 6
+   },
+   "hallazgos": []
+  },
+  "html": "permiso-es.html",
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 10,
+   "comprobaciones_fallidas": 43,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.18.1-3",
+    "7.18.3-1",
+    "7.18.4-1",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "presupuesto-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "presupuesto-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Budget Summary, Fiscal Year 2027",
+   "caracteres_texto": 343,
+   "imagenes": 1,
+   "figuras_con_alt": 1,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 1,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Caption": 1,
+    "Document": 1,
+    "Figure": 1,
+    "H1": 1,
+    "P": 1,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 70,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "presupuesto-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "presupuesto-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Resumen del presupuesto, año fiscal 2027",
+   "caracteres_texto": 388,
+   "imagenes": 1,
+   "figuras_con_alt": 1,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 1,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Caption": 1,
+    "Document": 1,
+    "Figure": 1,
+    "H1": 1,
+    "P": 1,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 70,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "queja-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "queja-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "ADA Grievance Form",
+   "caracteres_texto": 396,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 9,
+    "Span": 5
+   },
+   "hallazgos": []
+  },
+  "html": "queja-en.html",
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 10,
+   "comprobaciones_fallidas": 39,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.18.1-3",
+    "7.18.3-1",
+    "7.18.4-1",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "queja-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "queja-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Formulario de queja ADA",
+   "caracteres_texto": 448,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "P": 9,
+    "Span": 5
+   },
+   "hallazgos": []
+  },
+  "html": "queja-es.html",
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 10,
+   "comprobaciones_fallidas": 41,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.18.1-3",
+    "7.18.3-1",
+    "7.18.4-1",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "recoleccion-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "recoleccion-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Trash and Recycling Pickup Schedule",
+   "caracteres_texto": 356,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "P": 7
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 28,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "recoleccion-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "recoleccion-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Calendario de recogida de basura y reciclaje",
+   "caracteres_texto": 391,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "P": 7
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 30,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "tarifas-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "tarifas-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Permit Fee Schedule 2027",
+   "caracteres_texto": 403,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 1,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Caption": 1,
+    "Document": 1,
+    "H1": 1,
+    "P": 2,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 71,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "tarifas-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "tarifas-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Tarifas de permisos 2027",
+   "caracteres_texto": 464,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 1,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Caption": 1,
+    "Document": 1,
+    "H1": 1,
+    "P": 2,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 71,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "votacion-en": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "votacion-en.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "en",
+   "titulo": "Voter Guide: How to Vote in the County Election",
+   "caracteres_texto": 437,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "L": 2,
+    "LBody": 6,
+    "LI": 6,
+    "Lbl": 6,
+    "P": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 28,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ },
+ "votacion-es": {
+  "generacion_s": 0.0,
+  "despues": {
+   "archivo": "votacion-es.pdf",
+   "paginas": 1,
+   "etiquetado": true,
+   "idioma": "es",
+   "titulo": "Guía del votante: cómo votar en la elección del condado",
+   "caracteres_texto": 507,
+   "imagenes": 0,
+   "figuras_con_alt": 0,
+   "campos": 0,
+   "campos_sin_nombre": 0,
+   "tablas": 0,
+   "fuentes_no_incrustadas": [],
+   "pdfua_declarado": true,
+   "etiquetas": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "L": 2,
+    "LBody": 6,
+    "LI": 6,
+    "Lbl": 6,
+    "P": 1
+   },
+   "hallazgos": []
+  },
+  "html": null,
+  "verapdf_antes": {
+   "cumple": false,
+   "reglas_fallidas": 7,
+   "comprobaciones_fallidas": 30,
+   "reglas": [
+    "6.2-1",
+    "7.1-10",
+    "7.1-11",
+    "7.1-3",
+    "7.1-8",
+    "7.2-34",
+    "7.21.4.1-1"
+   ]
+  },
+  "verapdf_despues": {
+   "cumple": true,
+   "reglas_fallidas": 0,
+   "comprobaciones_fallidas": 0,
+   "reglas": []
+  }
+ }
+}

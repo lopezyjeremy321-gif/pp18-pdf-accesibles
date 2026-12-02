@@ -1,0 +1,107 @@
+{
+ "archivo": "presupuesto-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Resumen del presupuesto, año fiscal 2027",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Resumen del presupuesto, año fiscal 2027"
+  },
+  {
+   "t": "p",
+   "text": "Fondo general total: 48,6 millones de dólares, un 3,1 % más que el año anterior."
+  },
+  {
+   "t": "table",
+   "header": [
+    "Departamento",
+    "2026",
+    "2027",
+    "Cambio"
+   ],
+   "rows": [
+    [
+     "Seguridad pública",
+     "$19,2M",
+     "$20,1M",
+     "+4,7 %"
+    ],
+    [
+     "Obras públicas",
+     "$9,8M",
+     "$10,0M",
+     "+2,0 %"
+    ],
+    [
+     "Parques",
+     "$4,1M",
+     "$4,3M",
+     "+4,9 %"
+    ],
+    [
+     "Bibliotecas",
+     "$3,0M",
+     "$3,0M",
+     "0,0 %"
+    ],
+    [
+     "Administración",
+     "$11,0M",
+     "$11,2M",
+     "+1,8 %"
+    ]
+   ],
+   "caption": "Fondo general por departamento"
+  },
+  {
+   "t": "figure",
+   "src": "presupuesto-es-p1-img1.png",
+   "alt": "Gráfico de barras del fondo general por departamento: Seguridad pública $20,1M; Administración $11,2M; Obras públicas $10,0M; Parques $4,3M; Bibliotecas $3,0M.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Gráfico de barras del fondo general por departamento: Seguridad pública $20,1M; Administración $11,2M; Obras públicas $10,0M; Parques $4,3M; Bibliotecas $3,0M."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 6.3
+ },
+ "diagnostico_antes": {
+  "archivo": "presupuesto-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - presupuesto_final_v3.docx",
+  "caracteres_texto": 373,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 1,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "imagen_sin_alt",
+   "tabla_sin_encabezados",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

@@ -1,0 +1,18 @@
+{
+ "axe": {
+  "/ light": [],
+  "/es/ light": [],
+  "/formularios/permiso-en.html light": [],
+  "/formularios/permiso-es.html light": [],
+  "/formularios/queja-en.html light": [],
+  "/formularios/queja-es.html light": [],
+  "/ dark": [],
+  "/es/ dark": [],
+  "/formularios/permiso-en.html dark": [],
+  "/formularios/permiso-es.html dark": [],
+  "/formularios/queja-en.html dark": [],
+  "/formularios/queja-es.html dark": []
+ },
+ "movil_sin_scroll_horizontal": true,
+ "axe_total": 0
+}

@@ -1,0 +1,100 @@
+{
+ "archivo": "folleto-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Reabre el Parque del Río Ozama",
+ "paginas": 2,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Reabre el Parque del Río Ozama"
+  },
+  {
+   "t": "p",
+   "text": "Tras ocho meses de obras, el parque reabre el 3 de mayo con un sendero accesible nuevo y un área de juegos."
+  },
+  {
+   "t": "figure",
+   "src": "folleto-es-p1-img1.png",
+   "alt": "Plano del parque: un sendero ovalado rodea el área de juegos y los baños (WC) en el centro. La entrada está en la Av. Ozama, al norte; el Río Ozama queda en el borde sur.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Plano del parque: un sendero ovalado rodea el área de Juegos y los baños (WC) en el centro. La entrada está en la Av. Ozama, al norte; el Río Ozama queda en el borde sur."
+  },
+  {
+   "t": "h2",
+   "text": "Qué hay de nuevo"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Sendero circular pavimentado de 1,2 millas",
+    "Área de juegos con rampas",
+    "Dos baños accesibles",
+    "Estacionamiento gratis para 80 autos"
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "folleto-es-p1-img2.png",
+   "alt": "Ilustración de una caseta elevada sobre dos postes, con techo azul y cuerpo naranja, a la que se llega por una rampa inclinada desde el césped; representa el área de juegos con rampas del parque.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Ilustración de una caseta elevada sobre dos postes, con techo azul y cuerpo naranja, a la que se llega por una rampa inclinada desde el césped; representa el área de juegos con rampas del parque."
+  },
+  {
+   "t": "p",
+   "text": "Abierto todos los días de 6 a. m. a 8 p. m."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.1,
+  "alt_ia": 13.8
+ },
+ "diagnostico_antes": {
+  "archivo": "folleto-es.pdf",
+  "paginas": 2,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - folleto_final_v3.docx",
+  "caracteres_texto": 357,
+  "imagenes": 2,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "imagen_sin_alt",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "bloques_cambiados": 1
+  },
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

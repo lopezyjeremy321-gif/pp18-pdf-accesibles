@@ -1,0 +1,92 @@
+{
+ "archivo": "acta-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Board of Commissioners — Regular Meeting Minutes",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Board of Commissioners — Regular Meeting Minutes"
+  },
+  {
+   "t": "p",
+   "text": "Date: March 12, 2027. Location: County Hall, Room 2B. Called to order at 6:02 p.m. by Chair Ana Ventura."
+  },
+  {
+   "t": "h2",
+   "text": "Members present"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Ana Ventura, Chair",
+    "Luis Ortega, Vice Chair",
+    "Marta Cruz",
+    "Daniel Peña"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Approval of the agenda"
+  },
+  {
+   "t": "p",
+   "text": "Commissioner Cruz moved to approve the agenda as presented. Seconded by Commissioner Peña. Approved 4–0."
+  },
+  {
+   "t": "h2",
+   "text": "Public comment"
+  },
+  {
+   "t": "p",
+   "text": "Two residents spoke about bus stop lighting on Route 9. The Board asked staff to report back at the April meeting."
+  },
+  {
+   "t": "h2",
+   "text": "Adjournment"
+  },
+  {
+   "t": "p",
+   "text": "The meeting was adjourned at 7:15 p.m. Minutes prepared by the Office of the Clerk."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.1,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "acta-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - acta_final_v3.docx",
+  "caracteres_texto": 617,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

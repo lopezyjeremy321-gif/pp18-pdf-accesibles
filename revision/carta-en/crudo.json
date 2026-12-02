@@ -1,0 +1,54 @@
+{
+ "archivo": "carta-en.pdf",
+ "origen": "ocr",
+ "idioma": "en",
+ "titulo": "Letter to Residents About Property Reassessment",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)",
+   "ocr_conf": 0.987
+  },
+  {
+   "t": "h1",
+   "text": "Letter to Residents About Property Reassessment",
+   "ocr_conf": 0.592
+  },
+  {
+   "t": "p",
+   "text": "Dear resident; the County will update property values in 2027. You will receive your new assessment by mail in June. If you disagree with the value; you can file an appeal within 30 days. The appeal is free and can be filed online or in person. Sincerely; Office of the Property Appraiser.",
+   "ocr_conf": 0.754
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 51.5,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "carta-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "",
+  "caracteres_texto": 0,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "escaneado",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

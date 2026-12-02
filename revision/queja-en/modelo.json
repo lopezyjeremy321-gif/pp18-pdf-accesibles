@@ -1,0 +1,96 @@
+{
+ "archivo": "queja-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "ADA Grievance Form",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "ADA Grievance Form"
+  },
+  {
+   "t": "p",
+   "text": "Use this form to report a disability access problem with a county program, service or website."
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Your name"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Phone or email"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Program or place involved"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Date of the problem"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Describe the problem"
+  },
+  {
+   "t": "field",
+   "kind": "check",
+   "label": "I need a reply in Spanish"
+  },
+  {
+   "t": "p",
+   "text": "The ADA Coordinator will reply within 15 business days."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "queja-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - queja_final_v3.docx",
+  "caracteres_texto": 307,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 6,
+  "campos_sin_nombre": 6,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "campo_sin_nombre",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

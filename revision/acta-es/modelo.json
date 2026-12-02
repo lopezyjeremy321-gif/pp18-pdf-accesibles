@@ -1,0 +1,98 @@
+{
+ "archivo": "acta-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Junta de Comisionados — Acta de sesión ordinaria",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Junta de Comisionados — Acta de sesión ordinaria"
+  },
+  {
+   "t": "p",
+   "text": "Fecha: 12 de marzo de 2027. Lugar: Palacio del Condado, sala 2B. La presidenta Ana Ventura abrió la sesión a las 6:02 p. m."
+  },
+  {
+   "t": "h2",
+   "text": "Miembros presentes"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Ana Ventura, presidenta",
+    "Luis Ortega, vicepresidente",
+    "Marta Cruz",
+    "Daniel Peña"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Aprobación del orden del día"
+  },
+  {
+   "t": "p",
+   "text": "La comisionada Cruz propuso aprobar el orden del día. Lo secundó el comisionado Peña. Aprobado 4 a 0."
+  },
+  {
+   "t": "h2",
+   "text": "Comentarios del público"
+  },
+  {
+   "t": "p",
+   "text": "Dos residentes hablaron sobre la iluminación de las paradas de la ruta 9. La Junta pidió un informe para la sesión de abril."
+  },
+  {
+   "t": "h2",
+   "text": "Cierre"
+  },
+  {
+   "t": "p",
+   "text": "La sesión terminó a las 7:15 p. m. Acta preparada por la Secretaría del Condado."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "acta-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - acta_final_v3.docx",
+  "caracteres_texto": 666,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

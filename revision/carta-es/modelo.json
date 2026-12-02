@@ -1,0 +1,72 @@
+{
+ "archivo": "carta-es.pdf",
+ "origen": "ocr",
+ "idioma": "es",
+ "titulo": "Carta a los residentes sobre la reevaluación de propiedades",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)",
+   "ocr_conf": 0.886
+  },
+  {
+   "t": "h1",
+   "text": "Carta a los residentes sobre la reevaluación de propiedades",
+   "ocr_conf": 0.987
+  },
+  {
+   "t": "p",
+   "text": "Estimado residente: el Condado actualizará el valor de las propiedades en 2027. Recibirá su nueva evaluación por correo en junio."
+  },
+  {
+   "t": "p",
+   "text": "Si no está de acuerdo con el valor, puede apelar en un plazo de 30 días. La apelación es gratuita y se presenta en línea o en persona."
+  },
+  {
+   "t": "p",
+   "text": "Atentamente, Oficina del Tasador de Propiedades."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 31.8,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "carta-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "",
+  "caracteres_texto": 0,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "escaneado",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "bloques_cambiados": 3
+  },
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

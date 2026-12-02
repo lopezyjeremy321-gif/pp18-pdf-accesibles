@@ -1,0 +1,1427 @@
+{
+ "resumen": {
+  "documentos": 20,
+  "paginas": 22,
+  "hallazgos_antes": 128,
+  "hallazgos_despues": 0,
+  "estructura_maquina_pct": 0.887,
+  "estructura_tras_revision_pct": 1.0,
+  "texto_similitud_maquina": 0.999,
+  "texto_similitud_tras_revision": 1.0,
+  "ocr_cer_maquina": [
+   0.003,
+   0.0054,
+   0.0089,
+   0.0134
+  ],
+  "ocr_cer_tras_revision": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "imagenes_con_alt": "6/6",
+  "alt_editados_por_revisor": 1,
+  "idioma_detectado_ok": "20/20",
+  "maquina_segundos_por_pagina": 10.1,
+  "aprobados": "20/20",
+  "verapdf_ua1_antes_cumplen": "0/20",
+  "verapdf_ua1_despues_cumplen": "20/20",
+  "verapdf_comprobaciones_fallidas_antes": 722,
+  "verapdf_version": "veraPDF 1.30.4, perfil PDF/UA-1"
+ },
+ "documentos": {
+  "acta-en": {
+   "tipo": "texto",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "13/13",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "13/13",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.1,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 4,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 4
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 42,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "acta-es": {
+   "tipo": "texto",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "13/13",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "13/13",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 4,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 4
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 40,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "aviso-en": {
+   "tipo": "escaneado",
+   "origen": "ocr",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 0.997,
+    "estructura": "1/4",
+    "estructura_pct": 0.25,
+    "orden_lectura": null,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "4/4",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "escaneado",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 58.3,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "ocr_cer_maquina": 0.003,
+   "ocr_cer_tras_revision": 0.0,
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 5,
+    "comprobaciones_fallidas": 5,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "aviso-es": {
+   "tipo": "escaneado",
+   "origen": "ocr",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 0.996,
+    "estructura": "1/4",
+    "estructura_pct": 0.25,
+    "orden_lectura": null,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "4/4",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "escaneado",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 39.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "ocr_cer_maquina": 0.0054,
+   "ocr_cer_tras_revision": 0.0,
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 5,
+    "comprobaciones_fallidas": 5,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "carta-en": {
+   "tipo": "escaneado",
+   "origen": "ocr",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 0.991,
+    "estructura": "1/4",
+    "estructura_pct": 0.25,
+    "orden_lectura": null,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "4/4",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "escaneado",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 51.5,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "ocr_cer_maquina": 0.0089,
+   "ocr_cer_tras_revision": 0.0,
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 5,
+    "comprobaciones_fallidas": 5,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "carta-es": {
+   "tipo": "escaneado",
+   "origen": "ocr",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 0.991,
+    "estructura": "4/4",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "4/4",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "escaneado",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 31.8,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "ocr_cer_maquina": 0.0134,
+   "ocr_cer_tras_revision": 0.0,
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 3
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 5,
+    "comprobaciones_fallidas": 5,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "folleto-en": {
+   "tipo": "imagenes",
+   "origen": "texto",
+   "paginas": 2,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "8/8",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 2,
+    "imagenes_con_alt": 2
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "8/8",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 2,
+    "imagenes_con_alt": 2
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "imagen_sin_alt",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.1,
+    "alt_ia": 14.3
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "Figure": 2,
+    "H1": 1,
+    "H2": 1,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 2
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 28,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "folleto-es": {
+   "tipo": "imagenes",
+   "origen": "texto",
+   "paginas": 2,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "8/8",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 2,
+    "imagenes_con_alt": 2
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "8/8",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 2,
+    "imagenes_con_alt": 2
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "imagen_sin_alt",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.1,
+    "alt_ia": 13.8
+   },
+   "alt_editados_por_revisor": 1,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "Figure": 2,
+    "H1": 1,
+    "H2": 1,
+    "L": 1,
+    "LBody": 4,
+    "LI": 4,
+    "Lbl": 4,
+    "P": 2
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 28,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "permiso-en": {
+   "tipo": "formulario",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "campo_sin_nombre",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 10,
+    "Span": 6
+   },
+   "html_formulario": "permiso-en.html",
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 10,
+    "comprobaciones_fallidas": 43,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.18.1-3",
+     "7.18.3-1",
+     "7.18.4-1",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "permiso-es": {
+   "tipo": "formulario",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "campo_sin_nombre",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 10,
+    "Span": 6
+   },
+   "html_formulario": "permiso-es.html",
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 10,
+    "comprobaciones_fallidas": 43,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.18.1-3",
+     "7.18.3-1",
+     "7.18.4-1",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "presupuesto-en": {
+   "tipo": "tabla",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "26/26",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 1,
+    "imagenes_con_alt": 1
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "26/26",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 1,
+    "imagenes_con_alt": 1
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "imagen_sin_alt",
+    "tabla_sin_encabezados",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 7.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Caption": 1,
+    "Document": 1,
+    "Figure": 1,
+    "H1": 1,
+    "P": 1,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 70,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "presupuesto-es": {
+   "tipo": "tabla",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "26/26",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 1,
+    "imagenes_con_alt": 1
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "26/26",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 1,
+    "imagenes_con_alt": 1
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "imagen_sin_alt",
+    "tabla_sin_encabezados",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 6.3
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Caption": 1,
+    "Document": 1,
+    "Figure": 1,
+    "H1": 1,
+    "P": 1,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 70,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "queja-en": {
+   "tipo": "formulario",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "9/9",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "9/9",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "campo_sin_nombre",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 9,
+    "Span": 5
+   },
+   "html_formulario": "queja-en.html",
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 10,
+    "comprobaciones_fallidas": 39,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.18.1-3",
+     "7.18.3-1",
+     "7.18.4-1",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "queja-es": {
+   "tipo": "formulario",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "9/9",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "9/9",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "campo_sin_nombre",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "P": 9,
+    "Span": 5
+   },
+   "html_formulario": "queja-es.html",
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 10,
+    "comprobaciones_fallidas": 41,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.18.1-3",
+     "7.18.3-1",
+     "7.18.4-1",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "recoleccion-en": {
+   "tipo": "columnas",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "P": 7
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 28,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "recoleccion-es": {
+   "tipo": "columnas",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "P": 7
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 30,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "tarifas-en": {
+   "tipo": "tabla",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "27/27",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "27/27",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "tabla_sin_encabezados",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Caption": 1,
+    "Document": 1,
+    "H1": 1,
+    "P": 2,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 71,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "tarifas-es": {
+   "tipo": "tabla",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "27/27",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "27/27",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "tabla_sin_encabezados",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Caption": 1,
+    "Document": 1,
+    "H1": 1,
+    "P": 2,
+    "Span": 1,
+    "TBody": 1,
+    "TD": 20,
+    "TH": 4,
+    "THead": 1,
+    "TR": 6,
+    "Table": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 71,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "votacion-en": {
+   "tipo": "texto",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "L": 2,
+    "LBody": 6,
+    "LI": 6,
+    "Lbl": 6,
+    "P": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 28,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  },
+  "votacion-es": {
+   "tipo": "texto",
+   "origen": "texto",
+   "paginas": 1,
+   "idioma_detectado_ok": true,
+   "maquina": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "tras_revision": {
+    "texto_similitud": 1.0,
+    "estructura": "10/10",
+    "estructura_pct": 1.0,
+    "orden_lectura": 1.0,
+    "imagenes": 0,
+    "imagenes_con_alt": 0
+   },
+   "hallazgos_antes": [
+    "sin_etiquetas",
+    "sin_idioma",
+    "titulo",
+    "fuentes_no_incrustadas",
+    "sin_titulos",
+    "no_pdfua"
+   ],
+   "tiempos_s": {
+    "diagnostico": 0.0,
+    "extraccion": 0.0,
+    "alt_ia": 0.0
+   },
+   "alt_editados_por_revisor": 0,
+   "aprobado": true,
+   "aprobado_por": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "hallazgos_despues": [],
+   "etiquetas_despues": {
+    "Document": 1,
+    "H1": 1,
+    "H2": 2,
+    "L": 2,
+    "LBody": 6,
+    "LI": 6,
+    "Lbl": 6,
+    "P": 1
+   },
+   "html_formulario": null,
+   "verapdf_antes": {
+    "cumple": false,
+    "reglas_fallidas": 7,
+    "comprobaciones_fallidas": 30,
+    "reglas": [
+     "6.2-1",
+     "7.1-10",
+     "7.1-11",
+     "7.1-3",
+     "7.1-8",
+     "7.2-34",
+     "7.21.4.1-1"
+    ]
+   },
+   "verapdf_despues": {
+    "cumple": true,
+    "reglas_fallidas": 0,
+    "comprobaciones_fallidas": 0,
+    "reglas": []
+   }
+  }
+ }
+}

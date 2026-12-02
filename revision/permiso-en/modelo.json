@@ -1,0 +1,101 @@
+{
+ "archivo": "permiso-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Fence Permit Application",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Fence Permit Application"
+  },
+  {
+   "t": "p",
+   "text": "Complete all fields. Submit to the Permits Office with a site sketch."
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Owner full name"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Property address"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Phone number"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Email"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Fence height in feet"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Fence material"
+  },
+  {
+   "t": "field",
+   "kind": "check",
+   "label": "I confirm the fence is inside my property line"
+  },
+  {
+   "t": "p",
+   "text": "Signature and date are collected in person."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "permiso-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - permiso_final_v3.docx",
+  "caracteres_texto": 293,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 7,
+  "campos_sin_nombre": 7,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "campo_sin_nombre",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

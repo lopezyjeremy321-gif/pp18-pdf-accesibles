@@ -1,0 +1,95 @@
+{
+ "archivo": "folleto-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Ozama River Park Reopens",
+ "paginas": 2,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Ozama River Park Reopens"
+  },
+  {
+   "t": "p",
+   "text": "After eight months of work, the river park reopens on May 3 with a new accessible trail and a playground."
+  },
+  {
+   "t": "figure",
+   "src": "folleto-en-p1-img1.png",
+   "alt": "Park map: an oval trail loops around a playground and a restroom (WC). The entrance is on Av. Ozama at the top. The Ozama River runs along the bottom, south of the trail.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Park map: an oval trail loops around a playground and a restroom (WC). The entrance is on Av. Ozama at the top. The Ozama River runs along the bottom, south of the trail."
+  },
+  {
+   "t": "h2",
+   "text": "What is new"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Paved 1.2-mile loop trail",
+    "Playground with ramps",
+    "Two accessible restrooms",
+    "Free parking for 80 cars"
+   ]
+  },
+  {
+   "t": "figure",
+   "src": "folleto-en-p1-img2.png",
+   "alt": "Illustration of a playground with a raised play house on two posts and a ramp leading up from the grass, showing the park's wheelchair-accessible playground.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Illustration of a playground with a raised play house on two posts and a ramp leading up from the grass, showing the park's wheelchair-accessible playground."
+  },
+  {
+   "t": "p",
+   "text": "Open daily from 6 a.m. to 8 p.m."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.1,
+  "alt_ia": 14.3
+ },
+ "diagnostico_antes": {
+  "archivo": "folleto-en.pdf",
+  "paginas": 2,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - folleto_final_v3.docx",
+  "caracteres_texto": 300,
+  "imagenes": 2,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "imagen_sin_alt",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

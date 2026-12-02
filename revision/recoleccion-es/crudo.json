@@ -1,0 +1,87 @@
+{
+ "archivo": "recoleccion-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Calendario de recogida de basura y reciclaje",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Calendario de recogida de basura y reciclaje"
+  },
+  {
+   "t": "h2",
+   "text": "Zona norte"
+  },
+  {
+   "t": "p",
+   "text": "Basura: lunes y jueves."
+  },
+  {
+   "t": "p",
+   "text": "Reciclaje: miércoles alternos."
+  },
+  {
+   "t": "p",
+   "text": "Objetos grandes: primer sábado del mes."
+  },
+  {
+   "t": "h2",
+   "text": "Zona sur"
+  },
+  {
+   "t": "p",
+   "text": "Basura: martes y viernes."
+  },
+  {
+   "t": "p",
+   "text": "Reciclaje: jueves alternos."
+  },
+  {
+   "t": "p",
+   "text": "Objetos grandes: tercer sábado del mes."
+  },
+  {
+   "t": "p",
+   "text": "Saque los contenedores a la acera antes de las 6 a. m. En días feriados la recogida pasa al día siguiente."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "recoleccion-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - recoleccion_final_v3.docx",
+  "caracteres_texto": 384,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

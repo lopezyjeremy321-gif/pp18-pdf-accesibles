@@ -1,0 +1,102 @@
+{
+ "archivo": "tarifas-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Permit Fee Schedule 2027",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Permit Fee Schedule 2027"
+  },
+  {
+   "t": "p",
+   "text": "Fees apply from January 1, 2027. Payment by card adds a 2.5% processing fee."
+  },
+  {
+   "t": "table",
+   "header": [
+    "Permit type",
+    "Base fee",
+    "Per inspection",
+    "Processing time"
+   ],
+   "rows": [
+    [
+     "Fence",
+     "$45",
+     "$20",
+     "5 days"
+    ],
+    [
+     "Deck or porch",
+     "$120",
+     "$35",
+     "10 days"
+    ],
+    [
+     "Roof replacement",
+     "$150",
+     "$40",
+     "7 days"
+    ],
+    [
+     "New home",
+     "$1,200",
+     "$60",
+     "30 days"
+    ],
+    [
+     "Solar panels",
+     "$90",
+     "$35",
+     "7 days"
+    ]
+   ],
+   "caption": "Building permit fees"
+  },
+  {
+   "t": "p",
+   "text": "Questions: Permits Office, weekdays 8 a.m. to 4 p.m."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "tarifas-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - tarifas_final_v3.docx",
+  "caracteres_texto": 388,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 1,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "tabla_sin_encabezados",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

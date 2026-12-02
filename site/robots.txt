@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pp18-pdf-accesibles.vercel.app/sitemap.xml

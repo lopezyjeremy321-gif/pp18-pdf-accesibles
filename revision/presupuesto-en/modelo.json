@@ -1,0 +1,113 @@
+{
+ "archivo": "presupuesto-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Budget Summary, Fiscal Year 2027",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Budget Summary, Fiscal Year 2027"
+  },
+  {
+   "t": "p",
+   "text": "Total general fund: $48.6 million, 3.1% more than the previous year."
+  },
+  {
+   "t": "table",
+   "header": [
+    "Department",
+    "2026",
+    "2027",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Public safety",
+     "$19.2M",
+     "$20.1M",
+     "+4.7%"
+    ],
+    [
+     "Public works",
+     "$9.8M",
+     "$10.0M",
+     "+2.0%"
+    ],
+    [
+     "Parks",
+     "$4.1M",
+     "$4.3M",
+     "+4.9%"
+    ],
+    [
+     "Libraries",
+     "$3.0M",
+     "$3.0M",
+     "0.0%"
+    ],
+    [
+     "Administration",
+     "$11.0M",
+     "$11.2M",
+     "+1.8%"
+    ]
+   ],
+   "caption": "General fund by department"
+  },
+  {
+   "t": "figure",
+   "src": "presupuesto-en-p1-img1.png",
+   "alt": "Bar chart of general fund by department: Public safety $20.1M, Administration $11.2M, Public works $10.0M, Parks $4.3M, Libraries $3.0M.",
+   "w": 492,
+   "h": 230,
+   "alt_propuesto": "Bar chart of general fund by department: Public safety $20.1M, Administration $11.2M, Public works $10.0M, Parks $4.3M, Libraries $3.0M."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 7.0
+ },
+ "diagnostico_antes": {
+  "archivo": "presupuesto-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - presupuesto_final_v3.docx",
+  "caracteres_texto": 328,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 1,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "imagen_sin_alt",
+   "tabla_sin_encabezados",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

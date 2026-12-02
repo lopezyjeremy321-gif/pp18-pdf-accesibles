@@ -1,0 +1,85 @@
+{
+ "archivo": "votacion-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Guía del votante: cómo votar en la elección del condado",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Guía del votante: cómo votar en la elección del condado"
+  },
+  {
+   "t": "h2",
+   "text": "Antes del día de la elección"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Revise su inscripción en el sitio web de la Oficina Electoral.",
+    "Pida el voto por correo antes del 20 de octubre.",
+    "Busque su centro de votación en su tarjeta de votante."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "El día de la elección"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Los centros abren de 7 a. m. a 7 p. m.",
+    "Lleve una identificación con foto.",
+    "Pida una máquina de votación accesible o ayuda en español."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hay máquinas de votación accesibles en todos los centros."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "votacion-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - votacion_final_v3.docx",
+  "caracteres_texto": 500,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

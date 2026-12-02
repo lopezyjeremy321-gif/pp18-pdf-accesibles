@@ -1,0 +1,87 @@
+{
+ "archivo": "recoleccion-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Trash and Recycling Pickup Schedule",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Trash and Recycling Pickup Schedule"
+  },
+  {
+   "t": "h2",
+   "text": "North zone"
+  },
+  {
+   "t": "p",
+   "text": "Trash: Monday and Thursday."
+  },
+  {
+   "t": "p",
+   "text": "Recycling: every other Wednesday."
+  },
+  {
+   "t": "p",
+   "text": "Bulk items: first Saturday of the month."
+  },
+  {
+   "t": "h2",
+   "text": "South zone"
+  },
+  {
+   "t": "p",
+   "text": "Trash: Tuesday and Friday."
+  },
+  {
+   "t": "p",
+   "text": "Recycling: every other Thursday."
+  },
+  {
+   "t": "p",
+   "text": "Bulk items: third Saturday of the month."
+  },
+  {
+   "t": "p",
+   "text": "Place bins at the curb by 6 a.m. Holidays move pickup one day later."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "recoleccion-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - recoleccion_final_v3.docx",
+  "caracteres_texto": 350,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

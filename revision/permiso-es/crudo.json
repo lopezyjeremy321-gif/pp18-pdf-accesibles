@@ -1,0 +1,95 @@
+{
+ "archivo": "permiso-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Solicitud de permiso de verja",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Solicitud de permiso de verja"
+  },
+  {
+   "t": "p",
+   "text": "Complete todos los campos. Entréguela en la Oficina de Permisos con un croquis del terreno."
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Nombre completo del propietario"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Dirección de la propiedad"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Teléfono"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Correo electrónico"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Altura de la verja en pies"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Material de la verja"
+  },
+  {
+   "t": "field",
+   "kind": "check",
+   "label": "Confirmo que la verja está dentro de mi propiedad"
+  },
+  {
+   "t": "p",
+   "text": "La firma y la fecha se toman en persona."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "permiso-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - permiso_final_v3.docx",
+  "caracteres_texto": 370,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 7,
+  "campos_sin_nombre": 7,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "campo_sin_nombre",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

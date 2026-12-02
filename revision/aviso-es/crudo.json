@@ -1,0 +1,54 @@
+{
+ "archivo": "aviso-es.pdf",
+ "origen": "ocr",
+ "idioma": "es",
+ "titulo": "Aviso público: reparación de tubería de agua",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)",
+   "ocr_conf": 0.764
+  },
+  {
+   "t": "h1",
+   "text": "Aviso público: reparación de tubería de agua",
+   "ocr_conf": 0.743
+  },
+  {
+   "t": "p",
+   "text": "El Departamento de Obras Públicas reparará la tubería principal de la calle Duarte entre las avenidas 4 y 7 el 20 de abril de 2027 El servicio de agua se cortará de 9 a. m. a 3 p. m. Habrá agua embotellada en la estación de bomberos de la avenida 5. Para preguntas; llame a la línea de Obras Públicas en horario de oficina.",
+   "ocr_conf": 0.804
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 39.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "aviso-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "",
+  "caracteres_texto": 0,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "escaneado",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

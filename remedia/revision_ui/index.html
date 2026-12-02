@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión de PDF accesibles</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#docs">Saltar a los documentos</a>
+<header class="top">
+  <div>
+    <p class="kicker">Revisión humana · nada se genera sin tu aprobación</p>
+    <h1>PDF accesibles · Condado de Ozama (demo)</h1>
+  </div>
+  <p id="estado" class="estado" role="status" aria-live="polite"></p>
+</header>
+<main>
+  <p class="ayuda">Abre cada documento, compara con la página original y corrige lo que haga falta: tipo de cada bloque (título, párrafo, lista…), el texto (sobre todo en los escaneados, que vienen de OCR) y los textos alternativos que propuso la IA. Después pulsa <strong>Aprobar documento</strong>. Si cambias un documento aprobado, vuelve a quedar pendiente.</p>
+  <label class="filtro"><input type="checkbox" id="solo-pend"> Mostrar solo pendientes</label>
+  <div id="docs"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

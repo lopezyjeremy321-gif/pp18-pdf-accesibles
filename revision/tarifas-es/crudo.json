@@ -1,0 +1,102 @@
+{
+ "archivo": "tarifas-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Tarifas de permisos 2027",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Tarifas de permisos 2027"
+  },
+  {
+   "t": "p",
+   "text": "Las tarifas rigen desde el 1 de enero de 2027. El pago con tarjeta suma un cargo del 2,5 %."
+  },
+  {
+   "t": "table",
+   "header": [
+    "Tipo de permiso",
+    "Tarifa base",
+    "Por inspección",
+    "Plazo"
+   ],
+   "rows": [
+    [
+     "Verja",
+     "$45",
+     "$20",
+     "5 días"
+    ],
+    [
+     "Terraza o porche",
+     "$120",
+     "$35",
+     "10 días"
+    ],
+    [
+     "Cambio de techo",
+     "$150",
+     "$40",
+     "7 días"
+    ],
+    [
+     "Vivienda nueva",
+     "$1.200",
+     "$60",
+     "30 días"
+    ],
+    [
+     "Paneles solares",
+     "$90",
+     "$35",
+     "7 días"
+    ]
+   ],
+   "caption": "Tarifas de permisos de construcción"
+  },
+  {
+   "t": "p",
+   "text": "Preguntas: Oficina de Permisos, de lunes a viernes de 8 a. m. a 4 p. m."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "tarifas-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - tarifas_final_v3.docx",
+  "caracteres_texto": 449,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 1,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "tabla_sin_encabezados",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

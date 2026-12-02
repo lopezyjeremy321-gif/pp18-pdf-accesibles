@@ -1,0 +1,90 @@
+{
+ "archivo": "queja-es.pdf",
+ "origen": "texto",
+ "idioma": "es",
+ "titulo": "Formulario de queja ADA",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Condado de Ozama (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Formulario de queja ADA"
+  },
+  {
+   "t": "p",
+   "text": "Use este formulario para reportar un problema de acceso por discapacidad en un programa, servicio o sitio web del condado."
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Su nombre"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Teléfono o correo"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Programa o lugar"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Fecha del problema"
+  },
+  {
+   "t": "field",
+   "kind": "text",
+   "label": "Describa el problema"
+  },
+  {
+   "t": "field",
+   "kind": "check",
+   "label": "Necesito la respuesta en inglés"
+  },
+  {
+   "t": "p",
+   "text": "La coordinación ADA responderá en un máximo de 15 días hábiles."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "queja-es.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - queja_final_v3.docx",
+  "caracteres_texto": 351,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 6,
+  "campos_sin_nombre": 6,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "campo_sin_nombre",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": false,
+ "log": []
+}

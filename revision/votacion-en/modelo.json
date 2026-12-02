@@ -1,0 +1,85 @@
+{
+ "archivo": "votacion-en.pdf",
+ "origen": "texto",
+ "idioma": "en",
+ "titulo": "Voter Guide: How to Vote in the County Election",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)"
+  },
+  {
+   "t": "h1",
+   "text": "Voter Guide: How to Vote in the County Election"
+  },
+  {
+   "t": "h2",
+   "text": "Before election day"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Check your registration at the Elections Office website.",
+    "Request a mail ballot by October 20.",
+    "Find your polling place on your voter card."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "On election day"
+  },
+  {
+   "t": "list",
+   "items": [
+    "Polls are open from 7 a.m. to 7 p.m.",
+    "Bring a photo ID.",
+    "Ask for an accessible voting machine or help in Spanish."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Accessible voting machines are available at every polling place."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 0.0,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "votacion-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "Microsoft Word - votacion_final_v3.docx",
+  "caracteres_texto": 430,
+  "imagenes": 0,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [
+   "Helvetica",
+   "Helvetica-Bold"
+  ],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "fuentes_no_incrustadas",
+   "sin_titulos",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

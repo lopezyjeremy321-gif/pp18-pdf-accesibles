@@ -1,0 +1,72 @@
+{
+ "archivo": "aviso-en.pdf",
+ "origen": "ocr",
+ "idioma": "en",
+ "titulo": "Public Notice: Water Main Repair",
+ "paginas": 1,
+ "bloques": [
+  {
+   "t": "header",
+   "text": "Ozama County (demo)",
+   "ocr_conf": 0.999
+  },
+  {
+   "t": "h1",
+   "text": "Public Notice: Water Main Repair",
+   "ocr_conf": 0.833
+  },
+  {
+   "t": "p",
+   "text": "The Public Works Department will repair the water main on Duarte Street between 4th and 7th Avenue on April 20, 2027."
+  },
+  {
+   "t": "p",
+   "text": "Water service will be interrupted from 9 a.m. to 3 p.m. Bottled water will be available at the fire station on 5th Avenue."
+  },
+  {
+   "t": "p",
+   "text": "For questions, call the Public Works line during business hours."
+  }
+ ],
+ "tiempos_s": {
+  "diagnostico": 0.0,
+  "extraccion": 58.3,
+  "alt_ia": 0.0
+ },
+ "diagnostico_antes": {
+  "archivo": "aviso-en.pdf",
+  "paginas": 1,
+  "etiquetado": false,
+  "idioma": null,
+  "titulo": "",
+  "caracteres_texto": 0,
+  "imagenes": 1,
+  "figuras_con_alt": 0,
+  "campos": 0,
+  "campos_sin_nombre": 0,
+  "tablas": 0,
+  "fuentes_no_incrustadas": [],
+  "pdfua_declarado": false,
+  "etiquetas": {},
+  "hallazgos": [
+   "sin_etiquetas",
+   "sin_idioma",
+   "titulo",
+   "escaneado",
+   "no_pdfua"
+  ]
+ },
+ "aprobado": true,
+ "log": [
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "bloques_cambiados": 3
+  },
+  {
+   "at": "2026-12-01T23:22:34",
+   "by": "Claude (delegado por Jeremy en el chat, 2026-12-01)",
+   "aprobado": true
+  }
+ ]
+}

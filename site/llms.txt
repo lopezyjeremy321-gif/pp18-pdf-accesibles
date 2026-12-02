@@ -1,0 +1,7 @@
+# PP18 · Accessible PDF remediation (ADA Title II)
+> White-label PDF remediation for agencies and vendors serving US local governments: tagged PDF/UA-1, validated with veraPDF, English and Spanish, with a person approving every document.
+
+- Demo: 20 invented county PDFs (10 EN, 10 ES). veraPDF PDF/UA-1: 0/20 originals pass, 20/20 remediated pass.
+- Not a compliance certificate; screen-reader testing is a separate manual step.
+- Contact: jeremy@jeiperdservices.com
+- Code: https://github.com/lopezyjeremy321-gif/pp18-pdf-accesibles
