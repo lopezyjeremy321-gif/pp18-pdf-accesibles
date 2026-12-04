@@ -1,26 +1,26 @@
 {
   "/": {
-    "title": "Accessible PDF remediation for ADA Title II (PDF/UA)",
-    "description": "White-label PDF remediation case for agencies serving US local governments: tagged PDF/UA-1 validated with veraPDF, English and Spanish. Free 3-PDF sample."
+    "title": "Accessible PDF remediation for agencies | Jeiperd",
+    "description": "White-label PDF remediation for agencies serving US local governments: tagged PDF/UA-1 checked with veraPDF, in English and Spanish. Free 3-PDF sample."
   },
   "/es/": {
-    "title": "PDF accesibles para ADA Título II: remediación PDF/UA",
-    "description": "Caso de remediación de PDF en marca blanca para agencias que trabajan con gobiernos locales de EE. UU.: PDF/UA-1 validado con veraPDF, en inglés y español."
+    "title": "PDF accesibles en marca blanca para agencias | Jeiperd",
+    "description": "Remediación de PDF en marca blanca para agencias con gobiernos locales de EE. UU.: PDF/UA-1 validado con veraPDF, inglés y español. Pide la muestra gratis."
   },
   "/formularios/permiso-en.html": {
-    "title": "Accessible HTML form example: fence permit (demo)",
+    "title": "Accessible HTML form example: fence permit | Jeiperd",
     "description": "Demo of a county PDF form rebuilt as an accessible HTML page with labels, field types and autocomplete. Fictional Ozama County; this form sends nothing."
   },
   "/formularios/permiso-es.html": {
-    "title": "Formulario HTML accesible: permiso de verja (demo)",
+    "title": "Formulario HTML accesible: permiso de verja | Jeiperd",
     "description": "Demo de un formulario PDF de condado convertido en página HTML accesible, con etiquetas, tipos de campo y autocompletado. Condado ficticio; no envía nada."
   },
   "/formularios/queja-en.html": {
-    "title": "Accessible ADA grievance form in HTML (demo)",
+    "title": "Accessible ADA grievance form in HTML | Jeiperd",
     "description": "Demo ADA grievance form converted from PDF to accessible HTML, with labels and autocomplete, for reporting disability access problems. Fictional county."
   },
   "/formularios/queja-es.html": {
-    "title": "Formulario de queja ADA accesible en HTML (demo)",
+    "title": "Formulario de queja ADA accesible (demo) | Jeiperd",
     "description": "Demo de formulario de queja ADA convertido de PDF a HTML accesible, con etiquetas y autocompletado, para reportar problemas de acceso. Condado ficticio."
   }
 }

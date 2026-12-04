@@ -29,10 +29,10 @@ T = {
         "lang": "en", "path": "/", "other": "/es/", "other_label": "Español",
         "title": "Accessible PDF remediation for ADA Title II · PP18",
         "desc": "White-label PDF remediation for agencies and vendors serving US local governments: tagged PDF/UA-1, validated with veraPDF, English and Spanish, with a person approving every document.",
-        "skip": "Skip to content", "tag": "PP18 · Accessible PDFs",
-        "h1": "Accessible PDFs for local government, in English and Spanish.",
+        "skip": "Skip to content", "tag": "Accessible PDFs",
+        "h1": "Accessible PDF remediation for local governments (ADA Title II), in English and Spanish",
         "hero": "For web agencies and accessibility vendors with ADA Title II work: I take the backlog of municipal PDFs (minutes, fee tables, forms, scanned notices) and return tagged PDF/UA-1 files plus HTML versions of the forms. White-label, under NDA.",
-        "chip": "WCAG 2.1 AA · PDF/UA-1 · veraPDF",
+        "chip": "Checked against WCAG 2.1 AA and PDF/UA-1 with veraPDF.",
         "cta": "Send 3 PDFs for a free sample",
         "before": "Before", "after": "After",
         "res_h": "Measured on 20 demo documents",
@@ -69,10 +69,10 @@ T = {
         "lang": "es", "path": "/es/", "other": "/", "other_label": "English",
         "title": "PDF accesibles para gobiernos locales (ADA Título II) · PP18",
         "desc": "Remediación de PDF en marca blanca para agencias y proveedores que trabajan con gobiernos locales de EE. UU.: PDF/UA-1 etiquetado, validado con veraPDF, en inglés y español, con una persona aprobando cada documento.",
-        "skip": "Saltar al contenido", "tag": "PP18 · PDF accesibles",
-        "h1": "PDF accesibles para gobiernos locales, en inglés y español.",
+        "skip": "Saltar al contenido", "tag": "PDF accesibles",
+        "h1": "Remediación de PDF accesibles para gobiernos locales (ADA Título II), en inglés y español",
         "hero": "Para agencias web y proveedores de accesibilidad con trabajo de ADA Título II: tomo el montón de PDF municipales (actas, tablas de tarifas, formularios, avisos escaneados) y devuelvo archivos PDF/UA-1 etiquetados y versiones HTML de los formularios. En marca blanca y bajo NDA.",
-        "chip": "WCAG 2.1 AA · PDF/UA-1 · veraPDF",
+        "chip": "Revisado contra WCAG 2.1 AA y PDF/UA-1 con veraPDF.",
         "cta": "Envía 3 PDF para una muestra gratis",
         "before": "Antes", "after": "Después",
         "res_h": "Medido en 20 documentos demo",
@@ -154,7 +154,7 @@ def page(lang: str, res: dict, models: dict) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag"><span class="seal" aria-hidden="true"></span>{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["other_label"]}</a></div>
-<div class="hero"><div><span class="deadline">{t["chip"]}</span><h1>{t["h1"]}</h1><p>{E(t["hero"])}</p>
+<div class="hero"><div><h1>{t["h1"]}</h1><p>{E(t["hero"])}</p><p class="deadline">{t["chip"]}</p>
 <p><a class="cta" href="mailto:{MAIL}?subject=PDF%20sample">{t["cta"]}</a></p></div>
 <div class="pages"><figure><img src="/media/{hero_doc}-antes.png" width="260" height="336" alt=""><figcaption>{t["before"]}</figcaption></figure>
 <figure><img src="/media/{hero_doc}-despues.png" width="260" height="336" alt=""><figcaption>{t["after"]}</figcaption></figure></div></div></header>
@@ -166,7 +166,7 @@ def page(lang: str, res: dict, models: dict) -> str:
 <figure><img src="/media/{hero_doc}-despues.png" width="520" height="673" alt="" loading="lazy"><figcaption>{t["after"]}: {E(" · ".join(f"{k} {v}" for k, v in docs[hero_doc]["etiquetas_despues"].items()))}. veraPDF: {t["pass"]}.</figcaption></figure></div></section>
 <section><h2>{t["forms_h"]}</h2><p class="lead">{E(t["forms_p"])}</p><ul>{forms}</ul></section>
 <section><h2>{t["how_h"]}</h2><ol class="steps">{"".join(f"<li>{E(x)}</li>" for x in t["steps"])}</ol></section>
-<section><h2>{t["price_h"]}</h2><p>{E(t["price"])}</p><p><a class="cta" href="{CAL}">{"Book 15 minutes" if lang == "en" else "Agenda 15 minutos"}</a></p></section>
+<section><h2>{t["price_h"]}</h2><p>{E(t["price"])}</p><p><a class="cta sec" href="{CAL}">{"Book 15 minutes" if lang == "en" else "Agenda 15 minutos"}</a></p></section>
 <section><h2>{t["note_h"]}</h2><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["notes"])}</ul>
 <h2 class="h-sub">{t["limits_h"]}</h2><ul>{"".join(f"<li>{E(x)}</li>" for x in t["limits"])}</ul>
 <p>{t["docs"].format(r=REPO)}</p></section>
