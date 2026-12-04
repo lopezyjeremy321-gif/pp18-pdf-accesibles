@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost to remediate a batch of municipal PDFs for ADA Title II?", "a": "Batches of 20 short documents (1 to 3 pages) cost US$300 to US$900 depending on tables, forms and scans; longer files are quoted per page. A 3-document sample is free."},
+    {"q": "Can my web agency resell accessible PDF remediation under its own brand?", "a": "Yes. The work is white-label and under NDA, aimed at web agencies and accessibility vendors with ADA Title II work. Subcontract and NDA templates are in the repo."},
+    {"q": "What exactly do I get back when I send a batch of PDFs?", "a": "Tagged PDF/UA-1 files, HTML versions of the forms, the veraPDF report and a list of anything that needs a decision from the content owner."},
+    {"q": "Does passing veraPDF mean a PDF is fully accessible for screen reader users?", "a": "No. veraPDF checks the machine-verifiable rules of PDF/UA-1; a screen-reader pass with NVDA is still needed, and the test protocol is in the repo."},
+    {"q": "What happens to our county's PDF files after the remediation is delivered?", "a": "Client files are sent under NDA, never go to git and are deleted 30 days after delivery."},
+    {"q": "Will the remediated PDF forms still be fillable?", "a": "The fillable version is the HTML form, with labels, field types and autocomplete. The accessible PDF shows labeled boxes for printing, because Typst cannot create fillable PDF fields."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta corregir un lote de PDF municipales para ADA Título II?", "a": "Los lotes de 20 documentos cortos (1 a 3 páginas) cuestan de US$300 a US$900 según tablas, formularios y escaneados; los largos se cotizan por página. La muestra de 3 documentos es gratis."},
+    {"q": "¿Mi agencia web puede revender la corrección de PDF accesibles con su propia marca?", "a": "Sí. El trabajo es en marca blanca y bajo NDA, pensado para agencias web y proveedores de accesibilidad con trabajo de ADA Título II. Las plantillas de subcontrato y NDA están en el repositorio."},
+    {"q": "¿Qué recibo exactamente cuando envío un lote de PDF?", "a": "Archivos PDF/UA-1 etiquetados, versiones HTML de los formularios, el informe de veraPDF y la lista de lo que necesita una decisión del dueño del contenido."},
+    {"q": "¿Pasar veraPDF significa que el PDF es totalmente accesible para quien usa lector de pantalla?", "a": "No. veraPDF revisa las reglas de PDF/UA-1 que una máquina puede comprobar; sigue haciendo falta una prueba con lector de pantalla (NVDA), y el protocolo está en el repositorio."},
+    {"q": "¿Qué pasa con los PDF de nuestro condado después de entregar el trabajo?", "a": "Los archivos del cliente se envían bajo NDA, nunca van a git y se borran 30 días después de la entrega."},
+    {"q": "¿Los formularios PDF corregidos se pueden seguir llenando?", "a": "La versión rellenable es el formulario HTML, con etiquetas, tipos de campo y autocompletado. El PDF accesible muestra casillas con su etiqueta para imprimir, porque Typst no crea campos rellenables."}
+  ]
+}
