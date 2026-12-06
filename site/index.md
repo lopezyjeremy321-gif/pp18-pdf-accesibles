@@ -3,7 +3,7 @@ title: "Accessible PDF remediation for agencies | Jeiperd"
 description: "White-label PDF remediation for agencies serving US local governments: tagged PDF/UA-1 checked with veraPDF, in English and Spanish. Free 3-PDF sample."
 url: "https://pp18-pdf-accesibles.vercel.app/"
 lang: "en"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## Measured on 20 demo documents

@@ -3,7 +3,7 @@ title: "PDF accesibles en marca blanca para agencias | Jeiperd"
 description: "Remediación de PDF en marca blanca para agencias con gobiernos locales de EE. UU.: PDF/UA-1 validado con veraPDF, inglés y español. Pide la muestra gratis."
 url: "https://pp18-pdf-accesibles.vercel.app/es/"
 lang: "es"
-updated: "2026-12-04"
+updated: "2026-12-06"
 ---
 
 ## Medido en 20 documentos demo

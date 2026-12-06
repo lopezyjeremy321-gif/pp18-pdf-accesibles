@@ -448,12 +448,19 @@ def _vercel_agentes(site: Path) -> bool:
     cfg = json.loads(vj.read_text(encoding="utf-8"))
     if "routes" in cfg:
         return any(r.get("dest", "").endswith("index.md") for r in cfg["routes"])
-    if set(cfg) - {"headers", "redirects", "cleanUrls", "$schema"} or cfg.get("cleanUrls"):
+    if set(cfg) - {"headers", "redirects", "cleanUrls", "$schema"}:
         return False
-    simple = re.compile(r"^/[A-Za-z0-9_\-./]*(\(\.\*\))?$")
+    if cfg.get("cleanUrls"):
+        # routes no admite cleanUrls: solo se convierte si no hay páginas .html enlazadas sin extensión
+        # (las únicas .html sueltas son la 404 y la verificación de Google, que se piden con su nombre exacto)
+        sueltas = [f for f in site.rglob("*.html") if f.name != "index.html" and f.name != "404.html" and not f.name.startswith("google")]
+        if sueltas:
+            return False
+    # fuentes con texto literal y grupos de expresión regular, sin parámetros «:nombre» (valen igual en routes)
+    simple = re.compile(r"^/[A-Za-z0-9_\-./()|*\\]*$")
     rutas = []
     for h in cfg.get("headers", []):
-        if not simple.match(h["source"]):
+        if not simple.match(h["source"]) or ":" in h["source"]:
             return False
         rutas.append({"src": h["source"], "headers": {x["key"]: x["value"] for x in h["headers"]}, "continue": True})
     link = ('</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", '
